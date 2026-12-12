@@ -1,0 +1,62 @@
+[
+{
+  "directory": "/home/endym/NSUworks/OOP/lab1.1/build",
+  "command": "/usr/bin/c++  -I/home/endym/NSUworks/OOP/lab1.1/src/bit_array -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/include -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest -g -std=c++17 -o CMakeFiles/test_bit_array.dir/tests/test_bit_array.cpp.o -c /home/endym/NSUworks/OOP/lab1.1/tests/test_bit_array.cpp",
+  "file": "/home/endym/NSUworks/OOP/lab1.1/tests/test_bit_array.cpp",
+  "output": "CMakeFiles/test_bit_array.dir/tests/test_bit_array.cpp.o"
+},
+{
+  "directory": "/home/endym/NSUworks/OOP/lab1.1/build",
+  "command": "/usr/bin/c++  -I/home/endym/NSUworks/OOP/lab1.1/src/bit_array -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/include -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest -g -std=c++17 -o CMakeFiles/test_bit_array.dir/tests/test_size.cpp.o -c /home/endym/NSUworks/OOP/lab1.1/tests/test_size.cpp",
+  "file": "/home/endym/NSUworks/OOP/lab1.1/tests/test_size.cpp",
+  "output": "CMakeFiles/test_bit_array.dir/tests/test_size.cpp.o"
+},
+{
+  "directory": "/home/endym/NSUworks/OOP/lab1.1/build",
+  "command": "/usr/bin/c++  -I/home/endym/NSUworks/OOP/lab1.1/src/bit_array -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/include -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest -g -std=c++17 -o CMakeFiles/test_bit_array.dir/tests/test_bits.cpp.o -c /home/endym/NSUworks/OOP/lab1.1/tests/test_bits.cpp",
+  "file": "/home/endym/NSUworks/OOP/lab1.1/tests/test_bits.cpp",
+  "output": "CMakeFiles/test_bit_array.dir/tests/test_bits.cpp.o"
+},
+{
+  "directory": "/home/endym/NSUworks/OOP/lab1.1/build",
+  "command": "/usr/bin/c++  -I/home/endym/NSUworks/OOP/lab1.1/src/bit_array -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/include -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest -g -std=c++17 -o CMakeFiles/test_bit_array.dir/tests/test_bitwise.cpp.o -c /home/endym/NSUworks/OOP/lab1.1/tests/test_bitwise.cpp",
+  "file": "/home/endym/NSUworks/OOP/lab1.1/tests/test_bitwise.cpp",
+  "output": "CMakeFiles/test_bit_array.dir/tests/test_bitwise.cpp.o"
+},
+{
+  "directory": "/home/endym/NSUworks/OOP/lab1.1/build",
+  "command": "/usr/bin/c++  -I/home/endym/NSUworks/OOP/lab1.1/src/bit_array -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/include -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest -g -std=c++17 -o CMakeFiles/test_bit_array.dir/tests/test_shifts.cpp.o -c /home/endym/NSUworks/OOP/lab1.1/tests/test_shifts.cpp",
+  "file": "/home/endym/NSUworks/OOP/lab1.1/tests/test_shifts.cpp",
+  "output": "CMakeFiles/test_bit_array.dir/tests/test_shifts.cpp.o"
+},
+{
+  "directory": "/home/endym/NSUworks/OOP/lab1.1/build/src/bit_array",
+  "command": "/usr/bin/c++  -I/home/endym/NSUworks/OOP/lab1.1/src/bit_array -g -std=c++17 -o CMakeFiles/bit_array.dir/BitArray.cpp.o -c /home/endym/NSUworks/OOP/lab1.1/src/bit_array/BitArray.cpp",
+  "file": "/home/endym/NSUworks/OOP/lab1.1/src/bit_array/BitArray.cpp",
+  "output": "src/bit_array/CMakeFiles/bit_array.dir/BitArray.cpp.o"
+},
+{
+  "directory": "/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -I/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googlemock/include -I/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googlemock -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/include -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "file": "/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googlemock/include -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googlemock -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/include -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "file": "/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -I/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/include -I/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/include -isystem /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/home/endym/NSUworks/OOP/lab1.1/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+}
+]

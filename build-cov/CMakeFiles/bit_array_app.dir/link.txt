@@ -1,0 +1,1 @@
+/usr/bin/c++ --coverage -g --coverage CMakeFiles/bit_array_app.dir/main.cpp.o -o bit_array_app  src/bit_array/libbit_array.a 

@@ -1,0 +1,5 @@
+if(EXISTS "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array[1]_tests.cmake")
+  include("/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array[1]_tests.cmake")
+else()
+  add_test(test_bit_array_NOT_BUILT test_bit_array_NOT_BUILT)
+endif()

@@ -1,0 +1,381 @@
+Start testing: Dec 12 08:48 +07
+----------------------------------------------------------
+1/14 Testing: BitArrayConstructorsTest.DefaultConstructorCreatesEmptyArray
+1/14 Test: BitArrayConstructorsTest.DefaultConstructorCreatesEmptyArray
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayConstructorsTest.DefaultConstructorCreatesEmptyArray" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayConstructorsTest.DefaultConstructorCreatesEmptyArray" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayConstructorsTest.DefaultConstructorCreatesEmptyArray
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayConstructorsTest
+[ RUN      ] BitArrayConstructorsTest.DefaultConstructorCreatesEmptyArray
+[       OK ] BitArrayConstructorsTest.DefaultConstructorCreatesEmptyArray (0 ms)
+[----------] 1 test from BitArrayConstructorsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayConstructorsTest.DefaultConstructorCreatesEmptyArray" end time: Dec 12 08:48 +07
+"BitArrayConstructorsTest.DefaultConstructorCreatesEmptyArray" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/14 Testing: BitArrayConstructorsTest.ParamConstructorInitializesBitsAndMasksTail
+2/14 Test: BitArrayConstructorsTest.ParamConstructorInitializesBitsAndMasksTail
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayConstructorsTest.ParamConstructorInitializesBitsAndMasksTail" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayConstructorsTest.ParamConstructorInitializesBitsAndMasksTail" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayConstructorsTest.ParamConstructorInitializesBitsAndMasksTail
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayConstructorsTest
+[ RUN      ] BitArrayConstructorsTest.ParamConstructorInitializesBitsAndMasksTail
+[       OK ] BitArrayConstructorsTest.ParamConstructorInitializesBitsAndMasksTail (0 ms)
+[----------] 1 test from BitArrayConstructorsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayConstructorsTest.ParamConstructorInitializesBitsAndMasksTail" end time: Dec 12 08:48 +07
+"BitArrayConstructorsTest.ParamConstructorInitializesBitsAndMasksTail" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/14 Testing: BitArrayConstructorsTest.CopyConstructorCreatesIndependentCopy
+3/14 Test: BitArrayConstructorsTest.CopyConstructorCreatesIndependentCopy
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayConstructorsTest.CopyConstructorCreatesIndependentCopy" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayConstructorsTest.CopyConstructorCreatesIndependentCopy" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayConstructorsTest.CopyConstructorCreatesIndependentCopy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayConstructorsTest
+[ RUN      ] BitArrayConstructorsTest.CopyConstructorCreatesIndependentCopy
+[       OK ] BitArrayConstructorsTest.CopyConstructorCreatesIndependentCopy (0 ms)
+[----------] 1 test from BitArrayConstructorsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayConstructorsTest.CopyConstructorCreatesIndependentCopy" end time: Dec 12 08:48 +07
+"BitArrayConstructorsTest.CopyConstructorCreatesIndependentCopy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/14 Testing: BitArrayConstructorsTest.CopyAssignmentAndSelfAssignment
+4/14 Test: BitArrayConstructorsTest.CopyAssignmentAndSelfAssignment
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayConstructorsTest.CopyAssignmentAndSelfAssignment" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayConstructorsTest.CopyAssignmentAndSelfAssignment" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayConstructorsTest.CopyAssignmentAndSelfAssignment
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayConstructorsTest
+[ RUN      ] BitArrayConstructorsTest.CopyAssignmentAndSelfAssignment
+[       OK ] BitArrayConstructorsTest.CopyAssignmentAndSelfAssignment (0 ms)
+[----------] 1 test from BitArrayConstructorsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayConstructorsTest.CopyAssignmentAndSelfAssignment" end time: Dec 12 08:48 +07
+"BitArrayConstructorsTest.CopyAssignmentAndSelfAssignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/14 Testing: BitArrayConstructorsTest.SwapExchangesContents
+5/14 Test: BitArrayConstructorsTest.SwapExchangesContents
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayConstructorsTest.SwapExchangesContents" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayConstructorsTest.SwapExchangesContents" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayConstructorsTest.SwapExchangesContents
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayConstructorsTest
+[ RUN      ] BitArrayConstructorsTest.SwapExchangesContents
+[       OK ] BitArrayConstructorsTest.SwapExchangesContents (0 ms)
+[----------] 1 test from BitArrayConstructorsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayConstructorsTest.SwapExchangesContents" end time: Dec 12 08:48 +07
+"BitArrayConstructorsTest.SwapExchangesContents" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/14 Testing: BitArraySizeTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative
+6/14 Test: BitArraySizeTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArraySizeTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArraySizeTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArraySizeTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArraySizeTest
+[ RUN      ] BitArraySizeTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative
+[       OK ] BitArraySizeTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative (0 ms)
+[----------] 1 test from BitArraySizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArraySizeTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative" end time: Dec 12 08:48 +07
+"BitArraySizeTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/14 Testing: BitArraySizeTest.ClearAndPushBackWorkCorrectly
+7/14 Test: BitArraySizeTest.ClearAndPushBackWorkCorrectly
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArraySizeTest.ClearAndPushBackWorkCorrectly" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArraySizeTest.ClearAndPushBackWorkCorrectly" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArraySizeTest.ClearAndPushBackWorkCorrectly
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArraySizeTest
+[ RUN      ] BitArraySizeTest.ClearAndPushBackWorkCorrectly
+[       OK ] BitArraySizeTest.ClearAndPushBackWorkCorrectly (0 ms)
+[----------] 1 test from BitArraySizeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArraySizeTest.ClearAndPushBackWorkCorrectly" end time: Dec 12 08:48 +07
+"BitArraySizeTest.ClearAndPushBackWorkCorrectly" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/14 Testing: BitArrayBitsTest.SetResetAndQueries
+8/14 Test: BitArrayBitsTest.SetResetAndQueries
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayBitsTest.SetResetAndQueries" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayBitsTest.SetResetAndQueries" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayBitsTest.SetResetAndQueries
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayBitsTest
+[ RUN      ] BitArrayBitsTest.SetResetAndQueries
+[       OK ] BitArrayBitsTest.SetResetAndQueries (0 ms)
+[----------] 1 test from BitArrayBitsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayBitsTest.SetResetAndQueries" end time: Dec 12 08:48 +07
+"BitArrayBitsTest.SetResetAndQueries" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/14 Testing: BitArrayBitsTest.BoundsChecksThrowOutOfRange
+9/14 Test: BitArrayBitsTest.BoundsChecksThrowOutOfRange
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayBitsTest.BoundsChecksThrowOutOfRange" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayBitsTest.BoundsChecksThrowOutOfRange" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayBitsTest.BoundsChecksThrowOutOfRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayBitsTest
+[ RUN      ] BitArrayBitsTest.BoundsChecksThrowOutOfRange
+[       OK ] BitArrayBitsTest.BoundsChecksThrowOutOfRange (0 ms)
+[----------] 1 test from BitArrayBitsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayBitsTest.BoundsChecksThrowOutOfRange" end time: Dec 12 08:48 +07
+"BitArrayBitsTest.BoundsChecksThrowOutOfRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/14 Testing: BitArrayBitwiseTest.BitwiseOperatorsAndValidation
+10/14 Test: BitArrayBitwiseTest.BitwiseOperatorsAndValidation
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayBitwiseTest.BitwiseOperatorsAndValidation" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayBitwiseTest.BitwiseOperatorsAndValidation" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayBitwiseTest.BitwiseOperatorsAndValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayBitwiseTest
+[ RUN      ] BitArrayBitwiseTest.BitwiseOperatorsAndValidation
+[       OK ] BitArrayBitwiseTest.BitwiseOperatorsAndValidation (0 ms)
+[----------] 1 test from BitArrayBitwiseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayBitwiseTest.BitwiseOperatorsAndValidation" end time: Dec 12 08:48 +07
+"BitArrayBitwiseTest.BitwiseOperatorsAndValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/14 Testing: BitArrayBitwiseTest.EqualityAndInequalityOperators
+11/14 Test: BitArrayBitwiseTest.EqualityAndInequalityOperators
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayBitwiseTest.EqualityAndInequalityOperators" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayBitwiseTest.EqualityAndInequalityOperators" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayBitwiseTest.EqualityAndInequalityOperators
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayBitwiseTest
+[ RUN      ] BitArrayBitwiseTest.EqualityAndInequalityOperators
+[       OK ] BitArrayBitwiseTest.EqualityAndInequalityOperators (0 ms)
+[----------] 1 test from BitArrayBitwiseTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayBitwiseTest.EqualityAndInequalityOperators" end time: Dec 12 08:48 +07
+"BitArrayBitwiseTest.EqualityAndInequalityOperators" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/14 Testing: BitArrayShiftsTest.LeftShiftAcrossWordsAndBoundaries
+12/14 Test: BitArrayShiftsTest.LeftShiftAcrossWordsAndBoundaries
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayShiftsTest.LeftShiftAcrossWordsAndBoundaries" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayShiftsTest.LeftShiftAcrossWordsAndBoundaries" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayShiftsTest.LeftShiftAcrossWordsAndBoundaries
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayShiftsTest
+[ RUN      ] BitArrayShiftsTest.LeftShiftAcrossWordsAndBoundaries
+[       OK ] BitArrayShiftsTest.LeftShiftAcrossWordsAndBoundaries (0 ms)
+[----------] 1 test from BitArrayShiftsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayShiftsTest.LeftShiftAcrossWordsAndBoundaries" end time: Dec 12 08:48 +07
+"BitArrayShiftsTest.LeftShiftAcrossWordsAndBoundaries" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/14 Testing: BitArrayShiftsTest.RightShiftAcrossWordsAndBoundaries
+13/14 Test: BitArrayShiftsTest.RightShiftAcrossWordsAndBoundaries
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayShiftsTest.RightShiftAcrossWordsAndBoundaries" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayShiftsTest.RightShiftAcrossWordsAndBoundaries" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayShiftsTest.RightShiftAcrossWordsAndBoundaries
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayShiftsTest
+[ RUN      ] BitArrayShiftsTest.RightShiftAcrossWordsAndBoundaries
+[       OK ] BitArrayShiftsTest.RightShiftAcrossWordsAndBoundaries (0 ms)
+[----------] 1 test from BitArrayShiftsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayShiftsTest.RightShiftAcrossWordsAndBoundaries" end time: Dec 12 08:48 +07
+"BitArrayShiftsTest.RightShiftAcrossWordsAndBoundaries" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/14 Testing: BitArrayShiftsTest.WordAlignedSizesShifts
+14/14 Test: BitArrayShiftsTest.WordAlignedSizesShifts
+Command: "/home/endym/NSUworks/OOP/lab1.1/build-cov/test_bit_array" "--gtest_filter=BitArrayShiftsTest.WordAlignedSizesShifts" "--gtest_also_run_disabled_tests"
+Directory: /home/endym/NSUworks/OOP/lab1.1/build-cov
+"BitArrayShiftsTest.WordAlignedSizesShifts" start time: Dec 12 08:48 +07
+Output:
+----------------------------------------------------------
+Running main() from /home/endym/NSUworks/OOP/lab1.1/build-cov/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BitArrayShiftsTest.WordAlignedSizesShifts
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BitArrayShiftsTest
+[ RUN      ] BitArrayShiftsTest.WordAlignedSizesShifts
+[       OK ] BitArrayShiftsTest.WordAlignedSizesShifts (0 ms)
+[----------] 1 test from BitArrayShiftsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BitArrayShiftsTest.WordAlignedSizesShifts" end time: Dec 12 08:48 +07
+"BitArrayShiftsTest.WordAlignedSizesShifts" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 12 08:48 +07

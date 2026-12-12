@@ -1,0 +1,27 @@
+BitArrayTest.DefaultConstructorCreatesEmptyArray 3 0.00325701
+BitArrayTest.ParamConstructorInitializesBitsAndMasksTail 3 0.00267537
+BitArrayTest.CopyConstructorCreatesIndependentCopy 3 0.0026796
+BitArrayTest.CopyAssignmentAndSelfAssignment 3 0.00278369
+BitArrayTest.SwapExchangesContents 3 0.00275814
+BitArrayTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative 1 0.00821255
+BitArrayTest.ClearAndPushBackWorkCorrectly 1 0.00530391
+BitArrayTest.SetResetAndBoundsChecks 1 0.00824506
+BitArrayTest.BitwiseOperatorsAndValidation 1 0.00673039
+BitArrayTest.EqualityAndInequalityOperators 1 0.0088826
+BitArrayTest.LeftShiftAcrossWordsAndBoundaries 1 0.00854023
+BitArrayTest.RightShiftAcrossWordsAndBoundaries 1 0.0121873
+BitArrayConstructorsTest.DefaultConstructorCreatesEmptyArray 8 0.000721991
+BitArrayConstructorsTest.ParamConstructorInitializesBitsAndMasksTail 8 0.000463815
+BitArrayConstructorsTest.CopyConstructorCreatesIndependentCopy 8 0.000456727
+BitArrayConstructorsTest.CopyAssignmentAndSelfAssignment 8 0.000554127
+BitArrayConstructorsTest.SwapExchangesContents 8 0.00051966
+BitArraySizeTest.ResizeHandlesGrowShrinkSameSizeZeroAndNegative 8 0.000396348
+BitArraySizeTest.ClearAndPushBackWorkCorrectly 8 0.000464053
+BitArrayBitsTest.SetResetAndQueries 8 0.000598837
+BitArrayBitsTest.BoundsChecksThrowOutOfRange 8 0.000493912
+BitArrayBitwiseTest.BitwiseOperatorsAndValidation 8 0.000427954
+BitArrayBitwiseTest.EqualityAndInequalityOperators 8 0.000610406
+BitArrayShiftsTest.LeftShiftAcrossWordsAndBoundaries 8 0.000483799
+BitArrayShiftsTest.RightShiftAcrossWordsAndBoundaries 8 0.000444023
+BitArrayShiftsTest.WordAlignedSizesShifts 3 0.00130205
+---
